@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header><h1>Weather Forecast</h1></header>
+    <main>
+<!------------------------City search bar------------------------>        
+        <div class="search-box">
+            <div id="search">
+                    <input type="search" id="city-search" name="q" placeholder="Enter Your City Name">
+            </div>
+            <div id="search-btn">
+             <button class="btn">Search</button>
+            </div>
+            <div id="my-location">
+            <button class="btn">Use My Location</button>
+            </div>
+                <div id="toggle">
+                    <button class="btn" id="unit"> °C </button>
+                </div>
+        </div>
+
+        <section id="weather">
+            <div class="card">
+<!---------------------------------Weather Card------------------------>
+            <div class="weather-card">
+                <div class="city mini-card">
+                    <h2>City</h2>
+                    <span>Pune</span>
+                </div>
+                <div class="temp mini-card">
+                    <h2>Temperature</h2>
+                    <p><span>46</span></p>
+                </div>
+                <div class="condition-icon mini-card">
+                    <h2>Condition</h2>
+                    <img id="icon" src="./cloudy.png" alt="condition-icon">
+                </div>
+                <div class="humidity mini-card">
+                    <h2>Humidity</h2>
+                    <p><span>Very humid</span></p>
+                </div>
+                <div class="wind mini-card">
+                    <h2>Wind</h2>
+                    <div id="wind">
+                        <p>Speed : <span id="speed">span</span></p>
+                        <p>deg : <span id="deg">deg</span></p>
+                        <p>gust : <span id="gust">span</span></p>
+                    </div>
+                </div>
+                <div class="feels-like mini-card">
+                    <h2>Feels-like</h2>
+                    <p><span>feels-like</span></p>
+                </div>
+<!------------------------------Forecast Card------------------------->
+            </div>
+            <div class="forcast-card">
+                <div class="forecast-day">
+        <p class="date">Mon</p>
+        <img src="./cloudy.png" alt="condition">
+        <p class="minmaxtemp">32° / 24°</p>
+    </div>
+    <div class="forecast-day">
+        <p class="date">Tue</p>
+        <img src="./cloudy.png" alt="condition" >
+        <p class="minmaxtemp">30° / 22°</p>
+    </div>
+    <div class="forecast-day">
+        <p class="date">Wed</p>
+        <img src="./cloudy.png" alt="condition" >
+        <p class="minmaxtemp">33° / 25°</p>
+    </div>
+    <div class="forecast-day">
+        <p class="date">Thu</p>
+        <img src="./cloudy.png" alt="condition" >
+        <p class="minmaxtemp">29° / 21°</p>
+    </div>
+    <div class="forecast-day">
+        <p class="date">Fri</p>
+        <img src="./cloudy.png" alt="condition">
+        <p class="minmaxtemp">31° / 23°</p>
+    </div>
+            </div>
+
+            <div class="loading"></div>
+            <div class="error-msg"></div>
+        </div>
+        </section>
+
+    </main>
+        <script src="config.js"></script>    
+        <script src="script.js"></script>
+</body>
+</html>
